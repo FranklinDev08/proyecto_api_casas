@@ -1,0 +1,6 @@
+Flask
+pandas
+scikit-learn
+joblib
+numpy
+gunicorn  # Servidor de producción para el despliegue
